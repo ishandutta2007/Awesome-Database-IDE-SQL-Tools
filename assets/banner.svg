@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="140" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="140;110;140" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="960" cy="180" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;900;960" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="180;210;180" dur="11s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Animated Data Flow Lines (Background) -->
+  <g stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.25" fill="none">
+    <path d="M 40 270 Q 300 220 600 270 T 1160 260" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 55 Q 350 90 650 45 T 1160 65" stroke="#a855f7" stroke-opacity="0.22" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="5s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Decorative Database Cylinder Icon (Left) -->
+  <g transform="translate(80, 108)" opacity="0.85">
+    <ellipse cx="42" cy="16" rx="34" ry="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+    <path d="M 8 16 L 8 84 A 34 12 0 0 0 76 84 L 76 16" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+    <path d="M 8 40 A 34 12 0 0 0 76 40" fill="none" stroke="#818cf8" stroke-width="1.8" />
+    <path d="M 8 62 A 34 12 0 0 0 76 62" fill="none" stroke="#c084fc" stroke-width="1.8" />
+    <circle cx="62" cy="28" r="3" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <g transform="translate(195, 132)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome Database IDE &amp; SQL Tools
+    </text>
+    <text x="2" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms, Open-Source SQL IDEs, Query Builders &amp; Schema Tools
+    </text>
+    <!-- Feature Pills -->
+    <g transform="translate(2, 68)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="110" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+      <text x="55" y="17" text-anchor="middle" fill="#38bdf8">SQL IDEs</text>
+
+      <rect x="122" y="0" width="135" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-width="1" />
+      <text x="189" y="17" text-anchor="middle" fill="#818cf8">Query Builders</text>
+
+      <rect x="269" y="0" width="140" height="26" rx="13" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+      <text x="339" y="17" text-anchor="middle" fill="#c084fc">Schema &amp; ERDs</text>
+
+      <rect x="421" y="0" width="135" height="26" rx="13" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+      <text x="488" y="17" text-anchor="middle" fill="#34d399">Linters &amp; CLI</text>
+    </g>
+  </g>
+</svg>
