@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle SQL Developer](https://oracle.com)**  
-
-  Official freeware integrated development environment from Oracle for simplifying the development and management of Oracle Database in both traditional and cloud deployments, featuring PL/SQL debugging, data modeling, and migration tools.
-
-
-
-- **[DataGrip (JetBrains)](https://jetbrains.com)**  
-
-  Full-featured cross-platform database IDE offering intelligent context-sensitive SQL completion, live schema refactoring, visual execution plan diagrams, Git integration, and multi-engine support.
-
-
-
-- **[DBeaver Enterprise / CloudBeaver Enterprise](https://dbeaver.com)**  
-
-  Commercial edition of the universal database IDE adding native NoSQL/BigData drivers, visual query builders, mock data generators, schema compare, and enterprise team collaboration.
-
-
-
-- **[TablePlus](https://tableplus.com)**  
-
-  Fast, native desktop SQL IDE and database client for macOS, Windows, and Linux supporting PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, and ClickHouse with inline editing and safe-mode query previews.
-
-
-
-- **[Toad (Quest Software)](https://quest.com)**  
-
-  Enterprise database development and administration suite offering automated SQL optimization, PL/SQL and T-SQL debugging, schema comparison, and database health diagnostics for Oracle, SQL Server, and DB2.
-
-
-
-- **[PopSQL](https://popsql.com)**  
-
-  Collaborative cloud SQL editor and team workspace enabling shared query folders, real-time multiplayer editing, interactive charts, and scheduled SQL runs.
-
-
-
-- **[Navicat Premium](https://navicat.com)**  
-
-  Comprehensive commercial database IDE allowing simultaneous connections to MySQL, PostgreSQL, Oracle, SQLite, SQL Server, and MariaDB with visual query building, ER modeling, and data synchronization.
-
-
-
-- **[pgAdmin (Cloud / Managed Enterprise Deployments)](https://pgadmin.org)**  
-
-  Industry-standard PostgreSQL administration and SQL development suite offered both as a standalone desktop/web tool and integrated into managed cloud PostgreSQL offerings for visual query tuning and PL/pgSQL debugging.
-
-
-
-- **[Beekeeper Studio Ultimate](https://beekeeperstudio.io)**  
-
-  Commercial tier of the modern cross-platform SQL IDE adding Oracle, Cassandra, and ClickHouse drivers, cloud workspace sync, JSON row viewers, and multi-table import/export tools.
-
-
-
-- **[Retool](https://retool.com)**  
-
-  Low-code developer platform and SQL workspace allowing teams to write parameterized SQL queries, combine database data with APIs, and build internal CRUD tools and operational dashboards.
+| Product | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle SQL Developer](https://oracle.com)** | Official freeware integrated development environment from Oracle for simplifying the development and management of Oracle Database in both traditional and cloud deployments, featuring PL/SQL debugging, data modeling, and migration tools. | $0 (Free under Oracle Free Use Terms and Conditions) | Free forever for personal and commercial use; official Oracle Support requires an active Oracle Database support contract. |
+| **[DataGrip (JetBrains)](https://jetbrains.com)** | Full-featured cross-platform database IDE offering intelligent context-sensitive SQL completion, live schema refactoring, visual execution plan diagrams, Git integration, and multi-engine support. | Starts at $10.90/month or $109/year (Individual) | 30-day free trial with full commercial features; free forever for non-commercial use (learning, hobby, OSS) with mandatory anonymous telemetry. |
+| **[DBeaver Enterprise / CloudBeaver Enterprise](https://dbeaver.com)** | Commercial edition of the universal database IDE adding native NoSQL/BigData drivers, visual query builders, mock data generators, schema compare, and enterprise team collaboration. | Starts at $26/month or $255/year per user | 14-day free trial with unrestricted Enterprise features (no credit card required). |
+| **[TablePlus](https://tableplus.com)** | Fast, native desktop SQL IDE and database client for macOS, Windows, and Linux supporting PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, and ClickHouse with inline editing and safe-mode query previews. | Starts at $99 one-time (Basic, 1 device, 1 year of updates; $59/device renewal) | Free forever with core features, limited to 2 open tabs, 2 workspace windows, 2 active advanced filters, and 1 metrics board. |
+| **[Toad (Quest Software)](https://quest.com)** | Enterprise database development and administration suite offering automated SQL optimization, PL/SQL and T-SQL debugging, schema comparison, and database health diagnostics for Oracle, SQL Server, and DB2. | Starts at $229–$252/year (Toad Edge) or ~$550–$625/year (Toad for Oracle Base) | 30-day free trial with full features; expires after 30 days without a paid license. |
+| **[PopSQL](https://popsql.com)** | Collaborative cloud SQL editor and team workspace enabling shared query folders, real-time multiplayer editing, interactive charts, and scheduled SQL runs. | Starts at $19/editor/month (Premium) | Free forever ($0/editor/month) limited to 10 queries, 2 database connections, 2 dashboards, 2 weekly schedules, 1-day version history, and 1-hour run history. |
+| **[Navicat Premium](https://navicat.com)** | Comprehensive commercial database IDE allowing simultaneous connections to MySQL, PostgreSQL, Oracle, SQLite, SQL Server, and MariaDB with visual query building, ER modeling, and data synchronization. | Starts at $99.99/month or $999.99/year ($1,999 perpetual) | 14-day free trial with full functionality (no credit card required). |
+| **[pgAdmin (Cloud / Managed Enterprise Deployments)](https://pgadmin.org)** | Industry-standard PostgreSQL administration and SQL development suite offered both as a standalone desktop/web tool and integrated into managed cloud PostgreSQL offerings for visual query tuning and PL/pgSQL debugging. | $0 (Open-source under PostgreSQL License) | Free forever for personal, commercial, and enterprise use with no feature or user limits. |
+| **[Beekeeper Studio Ultimate](https://beekeeperstudio.io)** | Commercial tier of the modern cross-platform SQL IDE adding Oracle, Cassandra, and ClickHouse drivers, cloud workspace sync, JSON row viewers, and multi-table import/export tools. | Starts at $9/month billed annually ($108/year) or $18/month (Indie) | 14-day free trial of paid features (no credit card required); reverts to free forever Community Edition with unlimited tabs/connections. |
+| **[Retool](https://retool.com)** | Low-code developer platform and SQL workspace allowing teams to write parameterized SQL queries, combine database data with APIs, and build internal CRUD tools and operational dashboards. | Starts at $10/builder/month and $5/end-user/month billed annually (Team) | Free forever ($0/month) limited to 5 total users, 500 workflow runs/month, 5 GB Retool Database storage, 250 AI credits/month, and 1 environment. |
 
 
 
